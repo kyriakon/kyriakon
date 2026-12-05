@@ -137,3 +137,51 @@ The seven-day window between a member requesting deletion, or being refunded, an
 running. The account works normally throughout, delivery continues, and the closure can be cancelled
 from the account page.
 _Avoid_: pending deletion, cancellation (that term belongs to the consumer's statutory right)
+
+**Publication**:
+A member's collection of published content, made available as a website and a
+capsule. Distinct from unpublished drafts.
+
+**Website**:
+The HTTPS representation of a publication.
+
+**Capsule**:
+The native Gemini representation of a publication.
+
+**Unified publishing**:
+A publishing mode in which the website and capsule share canonical Gemtext content.
+The website may have its own presentation assets and custom homepage.
+_Avoid_: Gemini export (both protocols are first-class)
+
+**Independent publishing**:
+A publishing mode in which the website and capsule have separate content sources.
+
+**Theme**:
+The presentation applied to the HTTPS representation, including typography, colours
+and layout.
+
+**Presentation assets**:
+Stylesheets, scripts, fonts and other files used to present a website, distinct
+from content assets such as article images and documents.
+
+**Publishing tree**:
+The collection of files belonging to a publication, including private supporting
+files.
+
+**Content root**:
+The directory containing the canonical published content for a representation.
+
+**Publishing configuration**:
+Portable, member-controlled settings describing a publication's behaviour and
+presentation, distinct from platform-controlled identity and entitlements.
+
+**Draft**:
+Private proposed changes to a publication, not yet published.
+
+**Editor**:
+An interface for manipulating publishing files; the files themselves remain
+authoritative.
+
+**Site account**:
+The member account whose publishing tree serves a website, including an assigned
+own-domain website.
