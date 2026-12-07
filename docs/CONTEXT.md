@@ -201,3 +201,7 @@ The version of the source files most recently accepted for public serving by a m
 
 **Publication event**:
 A successful activation of an accepted revision, distinct from the individual changes that make up its source history. Restoring earlier content is a new publication event; an unchanged Publish action is not.
+
+**History purge**:
+Explicit destructive replacement of the retained source history of a managed publication, distinct from ordinary restoration. It removes discarded history under platform control, not external copies or information still in the accepted revision.
+_Avoid_: rollback (ordinary restoration preserves history)
