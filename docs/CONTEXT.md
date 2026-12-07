@@ -195,3 +195,9 @@ Hosting in which private editing is separate from explicit publication.
 
 **Independent hosting**:
 Hosting in which members directly maintain public content, without the managed publication workflow. Distinct from independent publishing, which describes the relationship between website and capsule content.
+
+**Accepted revision**:
+The version of the source files most recently accepted for public serving by a managed publication. Distinct from unpublished working files.
+
+**Publication event**:
+A successful activation of an accepted revision, distinct from the individual changes that make up its source history. Restoring earlier content is a new publication event; an unchanged Publish action is not.
