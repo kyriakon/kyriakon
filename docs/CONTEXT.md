@@ -137,3 +137,71 @@ The seven-day window between a member requesting deletion, or being refunded, an
 running. The account works normally throughout, delivery continues, and the closure can be cancelled
 from the account page.
 _Avoid_: pending deletion, cancellation (that term belongs to the consumer's statutory right)
+
+**Publication**:
+A member's collection of published content, made available as a website and a
+capsule. Distinct from unpublished drafts.
+
+**Website**:
+The HTTPS representation of a publication.
+
+**Capsule**:
+The native Gemini representation of a publication.
+
+**Unified publishing**:
+A publishing mode in which the website and capsule share canonical Gemtext content.
+The website may have its own presentation assets and custom homepage.
+_Avoid_: Gemini export (both protocols are first-class)
+
+**Independent publishing**:
+A publishing mode in which the website and capsule have separate content sources.
+
+**Theme**:
+The presentation applied to the HTTPS representation, including typography, colours
+and layout.
+
+**Presentation assets**:
+Stylesheets, scripts, fonts and other files used to present a website, distinct
+from content assets such as article images and documents.
+
+**Publishing tree**:
+The collection of files belonging to a publication, including private supporting
+files.
+
+**Content root**:
+The directory containing the canonical published content for a representation.
+
+**Publishing configuration**:
+Portable, member-controlled settings describing a publication's behaviour and
+presentation, distinct from platform-controlled identity and entitlements.
+
+**Draft**:
+Private proposed changes to a publication, not yet published. In managed hosting these belong to the private working tree.
+
+**Editor**:
+An interface for manipulating publishing files; the files themselves remain
+authoritative.
+
+**Site account**:
+The member account whose publishing tree serves a website, including an assigned
+own-domain website.
+
+**Private working tree**:
+The single member-editable collection of complete files for a managed publication, including unpublished changes. Distinct from accepted history and public content.
+_Avoid_: named draft set, server-side draft branch
+
+**Managed hosting**:
+Hosting in which private editing is separate from explicit publication.
+
+**Independent hosting**:
+Hosting in which members directly maintain public content, without the managed publication workflow. Distinct from independent publishing, which describes the relationship between website and capsule content.
+
+**Accepted revision**:
+The version of the source files most recently accepted for public serving by a managed publication. Distinct from unpublished working files.
+
+**Publication event**:
+A successful activation of an accepted revision, distinct from the individual changes that make up its source history. Restoring earlier content is a new publication event; an unchanged Publish action is not.
+
+**History purge**:
+Explicit destructive replacement of the retained source history of a managed publication, distinct from ordinary restoration. It removes discarded history under platform control, not external copies or information still in the accepted revision.
+_Avoid_: rollback (ordinary restoration preserves history)
