@@ -176,7 +176,7 @@ Portable, member-controlled settings describing a publication's behaviour and
 presentation, distinct from platform-controlled identity and entitlements.
 
 **Draft**:
-Private proposed changes to a publication, not yet published.
+Private proposed changes to a publication, not yet published. In managed hosting these belong to the private working tree.
 
 **Editor**:
 An interface for manipulating publishing files; the files themselves remain
@@ -185,3 +185,13 @@ authoritative.
 **Site account**:
 The member account whose publishing tree serves a website, including an assigned
 own-domain website.
+
+**Private working tree**:
+The single member-editable collection of complete files for a managed publication, including unpublished changes. Distinct from accepted history and public content.
+_Avoid_: named draft set, server-side draft branch
+
+**Managed hosting**:
+Hosting in which private editing is separate from explicit publication.
+
+**Independent hosting**:
+Hosting in which members directly maintain public content, without the managed publication workflow. Distinct from independent publishing, which describes the relationship between website and capsule content.
