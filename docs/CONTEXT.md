@@ -137,3 +137,24 @@ The seven-day window between a member requesting deletion, or being refunded, an
 running. The account works normally throughout, delivery continues, and the closure can be cancelled
 from the account page.
 _Avoid_: pending deletion, cancellation (that term belongs to the consumer's statutory right)
+
+**Privacy Covenant**:
+Kyriakon's binding undertaking concerning the protection and handling of
+**Protected material**, distinct from its informational privacy notice.
+_Avoid_: privacy policy (ambiguous with the notice)
+
+**Protected material**:
+Non-public material entrusted to Kyriakon, together with protected personal
+information and associated metadata.
+_Avoid_: private mail (too narrow)
+
+**Protected person**:
+A person entitled to invoke specified **Privacy Covenant** protections:
+contracting members, authorised organisational mailbox users, applicants,
+and Press authors and contracting customers.
+_Avoid_: data subject (a wider statutory category), SCIO member
+
+**Lawful compulsion**:
+A legally binding requirement applicable to Kyriakon, limited to its lawful
+scope, including duties imposed directly by statute.
+_Avoid_: lawful request (permission alone is insufficient)
