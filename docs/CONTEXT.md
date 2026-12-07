@@ -62,11 +62,9 @@ permanent mail loss.
 _Avoid_: password reset, reset phrase
 
 **Operator**:
-The person who runs the platform: provisioning, approving applications, and answering mail
-sent to the addresses the domain publishes. Today this is Oliver alone.
-_Avoid_: admin (that is the `admin@` address and its folder, not the role), owner, sysadmin,
-and the bare word for a third party that operates infrastructure — qualify those, as
-`threat-model.md` already does with "registry operator"
+The office responsible for Kyriakon's operations and the person appointed to it,
+with authority to direct delegated technical work.
+_Avoid_: owner, administrator (when referring to the office)
 
 **Operator host**:
 The always-on machine the operator runs for his own work, distinct from the mail box. It
@@ -158,3 +156,41 @@ _Avoid_: data subject (a wider statutory category), SCIO member
 A legally binding requirement applicable to Kyriakon, limited to its lawful
 scope, including duties imposed directly by statute.
 _Avoid_: lawful request (permission alone is insufficient)
+
+
+**Sub-operator**:
+A person exercising delegated operational authority under the **Operator**.
+_Avoid_: co-owner, independent operator
+
+**Supervising Bishop**:
+The canonically authorised Orthodox bishop exercising Kyriakon's reserved
+ecclesiastical authority.
+_Avoid_: patron, honorary adviser
+
+**Founder seat**:
+The protected trustee seat whose eligible holder can nominate a successor
+subject to confirmation by the **Supervising Bishop**.
+_Avoid_: ownership share, hereditary seat
+
+**SCIO member**:
+A constitutional member of Kyriakon's charity, distinct from a service user.
+_Avoid_: customer, account holder
+
+**Reserved decision**:
+A decision requiring approval under Kyriakon's governance arrangements rather
+than ordinary **Operator** discretion.
+_Avoid_: routine operational decision
+
+**Successor operator**:
+A person authorised to assume the office of **Operator**.
+_Avoid_: Custodian
+
+**Service retirement**:
+Permanent discontinuation of a particular service, distinct from individual
+account closure or dissolution of the charity.
+_Avoid_: Closing, suspension
+
+**Continuity provision**:
+Financial provision for maintaining or orderly discontinuing services and
+meeting associated obligations.
+_Avoid_: ring-fenced fund (unless legally established)
