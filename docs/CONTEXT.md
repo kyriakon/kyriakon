@@ -194,3 +194,39 @@ _Avoid_: Closing, suspension
 Financial provision for maintaining or orderly discontinuing services and
 meeting associated obligations.
 _Avoid_: ring-fenced fund (unless legally established)
+
+**Division**:
+An operational part of Kyriakon sharing the legal identity of the SCIO.
+_Avoid_: subsidiary, separate charity
+
+**Payment subledger**:
+The authoritative record of member payments and associated service entitlement,
+distinct from the **General ledger**.
+_Avoid_: statutory accounts
+
+**General ledger**:
+The authoritative financial accounting record of the charity.
+_Avoid_: Payment subledger
+
+**Historical project cost**:
+An evidenced cost of establishing Kyriakon before the SCIO's formation,
+distinct from an approved liability of the charity.
+_Avoid_: founder debt (unless separately established)
+
+**Publishing agreement**:
+An agreement governing the Press's publication of a contributor's work.
+_Avoid_: copyright assignment (unless expressly agreed)
+
+**Supported membership**:
+A **Member account** provided free or at a reduced price under Kyriakon's
+charitable access arrangements.
+_Avoid_p.write_texember, donor-sponsored individual
+
+**Standard membership**:
+A **Member account** provided at the ordinary service price.
+_Avoid_: SCIO membership
+
+**Support another member**:
+A voluntary gift towards pooled charitable access, separate from payment for
+a **Member account**.
+_Avoid_: individual sponsorship, subscription payment
